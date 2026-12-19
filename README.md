@@ -49,4 +49,4 @@
 
 <p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=akshgupta2003&show_icons=true&locale=en&layout=compact" alt="akshgupta2003" /></p>
 
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=akshgupta2003&" alt="akshgupta2003" /></p>
+<!-- <p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=akshgupta2003&" alt="akshgupta2003" /></p> -->
